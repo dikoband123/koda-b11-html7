@@ -1,0 +1,32 @@
+.container {
+  display: grid;
+  place-items: center;
+}
+
+.calculator {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  background-color: lightblue;
+  padding: 14px;
+  padding-top: 80px;
+  border-radius: 8px;
+}
+
+.screen {
+  background-color: white;
+  padding: 10px;
+}
+
+button {
+  border: none;
+  padding: 10px;
+  background-color: rgb(156, 201, 216);
+  border-radius: 12px;
+  box-shadow: -4px 2px 2px rgba(0, 0 , 0, 0.4);
+}
+
+.equal {
+  background-color: black;
+  color: white;
+}
